@@ -1,5 +1,24 @@
-# Welcome to GitHub Desktop!
+# BrightNest – Cleaning Services Website
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+A modern, responsive website concept for a fictional cleaning services business.
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## Overview
+BrightNest was created as a self-initiated portfolio project to demonstrate front-end web development skills and responsive website design.
+
+## Features
+- Responsive layout for desktop and mobile screens
+- Modern homepage and service sections
+- About section
+- Mobile-friendly navigation
+- Contact form for visitor enquiries
+
+## Technologies
+- HTML5
+- CSS3
+- JavaScript
+
+## Live Website
+https://funny-sorbet-80ae4a.netlify.app/
+
+## Project Type
+Self-initiated portfolio project.
