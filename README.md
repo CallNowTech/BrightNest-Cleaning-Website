@@ -22,3 +22,18 @@ https://funny-sorbet-80ae4a.netlify.app/
 
 ## Project Type
 Self-initiated portfolio project.
+
+## Project Screenshots
+
+### Homepage
+![BrightNest Homepage](BrightNest.png)
+
+### About
+![BrightNest About](BrightNest%20About.png)
+
+### Services
+![BrightNest Services](BrightNest%20Services.png)
+
+### Contact
+![BrightNest Contact](BrigjhtNest%20Contact.png)
+
